@@ -1,0 +1,8 @@
+# Windows: C:\Users\<you>\.ssh\config
+# Shortcut to the Ubuntu Server VM (VirtualBox NAT + port forward 2222 -> 22).
+# Connect with: ssh lab-ubuntu
+Host lab-ubuntu
+    HostName 127.0.0.1
+    Port 2222
+    User erik
+    IdentityFile ~/.ssh/id_ed25519_lab

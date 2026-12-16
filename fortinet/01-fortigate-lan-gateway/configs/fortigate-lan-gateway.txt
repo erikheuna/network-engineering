@@ -1,0 +1,41 @@
+# FortiOS 7.6.9 - Lab Fortinet 01
+# Interface port2 (LAN side)
+config system interface
+    edit "port2"
+        set mode static
+        set ip 192.168.10.1 255.255.255.0
+        set allowaccess ping
+        set role lan
+    next
+end
+
+# DHCP server for the LAN
+config system dhcp server
+    edit 2
+        set interface "port2"
+        set default-gateway 192.168.10.1
+        set netmask 255.255.255.0
+        config ip-range
+            edit 1
+                set start-ip 192.168.10.100
+                set end-ip 192.168.10.200
+            next
+        end
+    next
+end
+
+# Outbound policy with NAT and full logging
+config firewall policy
+    edit 1
+        set name "LAN-vers-Internet"
+        set srcintf "port2"
+        set dstintf "port1"
+        set action accept
+        set srcaddr "all"
+        set dstaddr "all"
+        set schedule "always"
+        set service "ALL"
+        set logtraffic all
+        set nat enable
+    next
+end

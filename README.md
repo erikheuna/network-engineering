@@ -2,7 +2,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Follow%20the%20series-0A66C2?style=flat-square)](https://www.linkedin.com/in/YOUR-LINKEDIN/)
 ![Status](https://img.shields.io/badge/status-in%20progress-brightgreen?style=flat-square)
-![Labs](https://img.shields.io/badge/labs-3-blue?style=flat-square)
+![Labs](https://img.shields.io/badge/labs-5-blue?style=flat-square)
 ![Tools](https://img.shields.io/badge/tools-Packet%20Tracer%20%7C%20Cisco%20IOS-049FD9?style=flat-square)
 
 A public, hands-on journey from absolute beginner to expert in **networking, telecoms and Linux system administration**, over 5 years. Every lab is documented here and explained in a LinkedIn article (published in French and English).
@@ -19,6 +19,8 @@ A public, hands-on journey from absolute beginner to expert in **networking, tel
 | [02](./02-dhcp) | Automating addressing with DHCP | Beginner | Packet Tracer | [FR](#) · [EN](#) |
 | [03](./03-acl) | Controlling traffic with ACLs | Beginner → Intermediate | Packet Tracer | [FR](#) · [EN](#) |
 | 04 | VLANs | Beginner → Intermediate | Packet Tracer | *coming soon* |
+| [Linux 01](./linux/01-ubuntu-server-ssh) | Ubuntu Server, key-based SSH, users and permissions | Beginner | VirtualBox, Ubuntu Server | [FR](#) · [EN](#) |
+| [Fortinet 01](./fortinet/01-fortigate-lan-gateway) | FortiGate-VM as the gateway of a LAN | Beginner → Intermediate | VMware Workstation, FortiGate-VM | [FR](#) · [EN](#) |
 
 ---
 
@@ -34,7 +36,10 @@ A public, hands-on journey from absolute beginner to expert in **networking, tel
 │   └── tp01.pkt               ← Packet Tracer file
 ├── 02-dhcp/
 ├── 03-acl/
-└── linux/                     ← Linux labs (coming soon)
+├── linux/                     ← Linux labs
+│   └── 01-ubuntu-server-ssh/
+└── fortinet/                  ← Fortinet labs
+    └── 01-fortigate-lan-gateway/
 ```
 
 Each lab folder follows the same layout, so you can jump into any of them.
