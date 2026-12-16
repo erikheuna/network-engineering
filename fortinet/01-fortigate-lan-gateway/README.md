@@ -110,7 +110,7 @@ show system dhcp server
 ![Policy](./images/policy.png)
 ![NAT](./images/policy-nat.png)
 
-Unlike a Cisco ACL (see [lab 03](../../03-acl)), a FortiGate policy is **stateful**: reply traffic is allowed automatically, and **NAT** replaces the client's private address with `port1`'s address, as a home router does.
+Unlike a Cisco ACL (see [lab 03](../../03-access-list)), a FortiGate policy is **stateful**: reply traffic is allowed automatically, and **NAT** replaces the client's private address with `port1`'s address, as a home router does.
 
 ## 6. The client VM
 
